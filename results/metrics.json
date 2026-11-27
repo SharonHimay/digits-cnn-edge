@@ -1,0 +1,101 @@
+{
+  "lingkungan": {
+    "python": "3.12.6",
+    "keras": "3.15.1"
+  },
+  "hasil": {
+    "logistik_piksel": {
+      "normal": 0.958,
+      "digeser": 0.414,
+      "parameter": 650
+    },
+    "mlp": {
+      "normal": {
+        "nilai": [
+          0.975,
+          0.975,
+          0.972
+        ],
+        "rata2": 0.974,
+        "std": 0.001
+      },
+      "digeser": {
+        "nilai": [
+          0.458,
+          0.444,
+          0.426
+        ],
+        "rata2": 0.442,
+        "std": 0.013
+      },
+      "parameter": 2410
+    },
+    "cnn": {
+      "normal": {
+        "nilai": [
+          0.969,
+          0.972,
+          0.972
+        ],
+        "rata2": 0.971,
+        "std": 0.001
+      },
+      "digeser": {
+        "nilai": [
+          0.593,
+          0.62,
+          0.556
+        ],
+        "rata2": 0.59,
+        "std": 0.026
+      },
+      "parameter": 1898
+    },
+    "mlp_aug": {
+      "normal": {
+        "nilai": [
+          0.961,
+          0.947,
+          0.95
+        ],
+        "rata2": 0.953,
+        "std": 0.006
+      },
+      "digeser": {
+        "nilai": [
+          0.9,
+          0.904,
+          0.895
+        ],
+        "rata2": 0.9,
+        "std": 0.004
+      },
+      "parameter": 2410
+    },
+    "cnn_aug": {
+      "normal": {
+        "nilai": [
+          0.975,
+          0.981,
+          0.964
+        ],
+        "rata2": 0.973,
+        "std": 0.007
+      },
+      "digeser": {
+        "nilai": [
+          0.952,
+          0.949,
+          0.936
+        ],
+        "rata2": 0.946,
+        "std": 0.007
+      },
+      "parameter": 1898
+    },
+    "mac_per_gambar": {
+      "mlp": 2368,
+      "cnn": 23680
+    }
+  }
+}
